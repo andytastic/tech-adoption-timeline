@@ -8,7 +8,7 @@ A thousand years of technological breakthroughs, and how fast the modern ones sp
 - To see how fast new technologies spread
 - **Next:** write my first skill
 
-**Live page:** `https://<your-username>.github.io/tech-adoption-timeline/` (once GitHub Pages is on)
+**Live page:** [andytastic.github.io/tech-adoption-timeline](https://andytastic.github.io/tech-adoption-timeline/)
 
 ---
 
