@@ -101,6 +101,13 @@
       "source": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
     },
     {
+      "id": "integrated-circuit",
+      "year": 1958,
+      "title": "Integrated circuit",
+      "why": "Jack Kilby at Texas Instruments built a complete circuit on a single piece of semiconductor. Every microchip since descends from that idea.",
+      "source": "https://en.wikipedia.org/wiki/Integrated_circuit"
+    },
+    {
       "id": "arpanet",
       "year": 1969,
       "title": "ARPANET",
